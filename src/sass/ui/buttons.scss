@@ -1,0 +1,30 @@
+@use "/src/sass/base/variables.scss" as *;
+@use "/src/sass/base/mixins.scss" as *;
+
+.btn-homepage {
+  @include button;
+  width: 101px;
+  height: 38px;
+  background-color: $red;
+}
+
+.btn-try {
+  @include button;
+  width: 101px;
+  height: 38px;
+  background-color: $red;
+}
+
+.btn-wiki {
+  @include button;
+  width: 101px;
+  height: 38px;
+  background-color: $grey;
+}
+
+.btn-load {
+  @include button;
+  width: 170px;
+  height: 38px;
+  background-color: $red;
+}

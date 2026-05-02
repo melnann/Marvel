@@ -1,0 +1,94 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.comic {
+  margin: 50px 0 150px 0;
+  display: flex;
+  column-gap: 50px;
+  &__img {
+    width: 293px;
+  }
+
+  &__wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+  &__info {
+    display: flex;
+    flex-direction: column;
+    width: 550px;
+    row-gap: 40px;
+  }
+  &__back {
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 18px;
+    color: $dark;
+  }
+
+  &__top {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    font-weight: 700;
+    font-size: 22px;
+    color: $dark;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 22px;
+    color: $dark;
+  }
+
+  &__description {
+    font-weight: 400;
+    font-size: 18px;
+    color: $dark;
+  }
+
+  &__details {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    font-weight: 400;
+    font-size: 18px;
+    color: $dark;
+  }
+
+  &__price {
+    font-weight: 700;
+    font-size: 24px;
+    color: $red;
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .comic {
+    column-gap: 25px;
+    &__img {
+      width: 200px;
+    }
+    &__info {
+      width: 392px;
+    }
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .comic {
+    flex-direction: column;
+    row-gap: 25px;
+    &__wrapper {
+      flex-direction: column;
+      row-gap: 25px;
+    }
+    &__img {
+      margin: 0 auto;
+      width: 292px;
+    }
+    &__info {
+      width: 100%;
+    }
+  }
+}

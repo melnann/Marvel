@@ -1,0 +1,58 @@
+@use "/src/sass/base/variables.scss" as *;
+
+.header {
+  padding-top: 55px;
+
+  &__top {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 28px;
+    color: $dark;
+    span {
+      color: $red;
+      padding-right: 4px;
+    }
+  }
+
+  &__nav {
+    ul {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0;
+
+      li {
+        list-style-type: none;
+      }
+    }
+    &-item {
+      font-weight: 700;
+      font-size: 24px;
+      color: $dark;
+      line-height: normal;
+      font-style: normal;
+      text-decoration: none;
+    }
+    &-red {
+      color: $red;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .header {
+    &__top {
+      flex-direction: column;
+    }
+    &__nav {
+      padding-top: 25px;
+      ul {
+        justify-content: flex-start;
+      }
+    }
+  }
+}
